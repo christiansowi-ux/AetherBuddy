@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.spec
+installer_output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project specific
+aether_data.json
+Aether_Screenshots/
+aether_icon.ico
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
